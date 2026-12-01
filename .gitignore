@@ -1,0 +1,33 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environment & environment variables
+venv/
+.venv/
+env/
+ENV/
+.env
+.env.*
+
+# IDE / Editor (VS Code, PyCharm, dll.)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File lokal / log / database lokal
+*.log
+*.sqlite3
+*.db
