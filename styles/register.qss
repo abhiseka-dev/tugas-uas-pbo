@@ -1,0 +1,119 @@
+/* === PINE & TRAIL AMBER THEME (REGISTER) === */
+
+QWidget {
+    background-color: #111814;
+    color: #E6ECE8;
+    font-family: "Segoe UI", "Inter", "Ubuntu", sans-serif;
+    font-size: 14px;
+}
+
+/* Judul Halaman */
+QLabel#daftarLabel {
+    color: #F4B942;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 12px 0 6px 0;
+}
+
+/* Label Form */
+QLabel {
+    color: #B8C7BE;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: transparent;
+}
+
+/* Input Field */
+QLineEdit[role="input"] {
+    background-color: #1A241E;
+    color: #F2F6F4;
+    border: 1px solid #2C3D33;
+    border-radius: 8px;
+    padding: 9px 12px;
+    selection-background-color: #D98A1C;
+    selection-color: #111814;
+}
+
+QLineEdit[role="input"]:hover {
+    border: 1px solid #3F5749;
+    background-color: #1E2A23;
+}
+
+QLineEdit[role="input"]:focus {
+    border: 1.5px solid #E59A24;
+    background-color: #202D25;
+}
+
+QLineEdit[role="input"]:disabled {
+    background-color: #151D18;
+    color: #6F8277;
+    border: 1px solid #222E27;
+}
+
+/* Tombol Utama (Daftar) */
+QPushButton[role="primary"] {
+    background-color: #E59A24;
+    color: #111814;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+QPushButton[role="primary"]:hover {
+    background-color: #F2AC38;
+}
+
+QPushButton[role="primary"]:pressed {
+    background-color: #C47E14;
+}
+
+QPushButton[role="primary"]:disabled {
+    background-color: #2B362F;
+    color: #6E7E74;
+}
+
+/* Dialog / QMessageBox */
+QMessageBox {
+    background-color: #16201A;
+    color: #E6ECE8;
+}
+
+QMessageBox QPushButton {
+    background-color: #24332A;
+    color: #E6ECE8;
+    border: 1px solid #364A3E;
+    border-radius: 6px;
+    padding: 6px 14px;
+    min-width: 70px;
+}
+
+QMessageBox QPushButton:hover {
+    background-color: #2F4237;
+    border-color: #E59A24;
+}
+
+QLineEdit[role="input"]::placeholder {
+    color: #6E8276;
+}QTextEdit[role="input"] {
+    background-color: #1A241E;
+    color: #F2F6F4;
+    border: 1px solid #2C3D33;
+    border-radius: 8px;
+    padding: 8px 12px;
+    selection-background-color: #D98A1C;
+    selection-color: #111814;
+}
+
+QTextEdit[role="input"]:hover {
+    border: 1px solid #3F5749;
+    background-color: #1E2A23;
+}
+
+QTextEdit[role="input"]:focus {
+    border: 1.5px solid #E59A24;
+    background-color: #202D25;
+}
