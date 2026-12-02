@@ -117,3 +117,38 @@ QTextEdit[role="input"]:focus {
     border: 1.5px solid #E59A24;
     background-color: #202D25;
 }
+
+/* Scrollbar Vertikal (Modern Minimalist - Pine & Trail Amber) */
+QScrollBar:vertical {
+    background: transparent;
+    width: 8px;
+    margin: 4px 2px 4px 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #3A4D43;          /* Pine muted */
+    min-height: 24px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #E59A24;          /* Trail Amber saat di-hover */
+}
+
+QScrollBar::handle:vertical:pressed {
+    background: #C98216;
+}
+
+/* Hilangkan tombol panah atas/bawah jadul */
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+    background: none;
+    border: none;
+}
+
+/* Hilangkan area track kotak-kotak di atas/bawah handle */
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}

@@ -11,6 +11,10 @@ from PyQt5.QtWidgets import (
     QVBoxLayout,
     QWidget,
 )
+try:
+    from windows.register import Register
+except ImportError:
+    from register import Register
 
 
 def load_qss(path: Path) -> str:
@@ -24,6 +28,7 @@ class Login(QWidget):
         super().__init__()
         self.setWindowTitle("Login")
         self.resize(420, 280)
+        self.register_window = None
 
         main_layout = QVBoxLayout()
         main_layout.setContentsMargins(24, 24, 24, 24)
@@ -58,9 +63,11 @@ class Login(QWidget):
 
         self.register_button = QPushButton("Daftar")
         self.register_button.setProperty("role", "secondary")
+        self.register_button.clicked.connect(self.register_button_func)
 
         self.login_button = QPushButton("Masuk")
         self.login_button.setProperty("role", "primary")
+        self.login_button.clicked.connect(self.login_button_func)
 
         button_layout.addWidget(self.register_button)
         button_layout.addWidget(self.login_button)
@@ -71,6 +78,14 @@ class Login(QWidget):
         main_layout.addLayout(button_layout)
 
         self.setLayout(main_layout)
+
+    def register_button_func(self):
+        self.register_window = Register()
+        self.register_window.show()
+        self.close()
+
+    def login_button_func(self):
+        pass
 
 
 if __name__ == "__main__":
